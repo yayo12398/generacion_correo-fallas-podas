@@ -1,0 +1,28 @@
+# --- Datos operacionales generados (NO versionar) ---
+# Excel de salida con datos reales de fallas/clientes/comunas
+salidas_correo_vegetacion/
+salidas_sql_fallas_vegetacion/
+*.xlsx
+*.bak_*.xlsx
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# --- Config local / secretos ---
+# Las credenciales van en variables de entorno: MYSQL_HOST, MYSQL_USER, MYSQL_PASS
+.env
+*.env
+config.local.*
+
+# --- Claude Code local ---
+.claude/settings.local.json
+
+# --- SO / editor ---
+Thumbs.db
+Desktop.ini
+.DS_Store
